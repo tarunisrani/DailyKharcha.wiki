@@ -33,3 +33,7 @@ This wiki contains the list of API(s) needed for DailyKharcha server.
 - Group detail
 - Group list complete
 - Group list for user id
+
+### User Authentication
+- Email verification
+- Mobile no verification
